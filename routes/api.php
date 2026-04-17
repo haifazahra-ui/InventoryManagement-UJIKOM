@@ -8,6 +8,6 @@ Route::post('/login', [AuthController::class, 'login']);
 
 Route::get('/inventories', [InventoryController::class, 'index']);
 Route::post('/inventories', [InventoryController::class, 'store']);
-Route::get('/inventories', [InventoryController::class, 'show']);
-Route::put('/inventories', [InventoryController::class, 'update']);
-Route::delete('/inventories', [InventoryController::class, 'destroy']);
+Route::get('/inventories/{id}', [InventoryController::class, 'show']); 
+Route::put('/inventories/{id}', [InventoryController::class, 'update']); 
+Route::delete('/inventories/{id}', [InventoryController::class, 'destory']);
